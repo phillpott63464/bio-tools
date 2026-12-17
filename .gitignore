@@ -1,0 +1,4 @@
+web_ui/
+__pycache__/
+.marimo/
+.pytest_cache/
